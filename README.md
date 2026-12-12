@@ -4,29 +4,15 @@ Code and data accompanying the paper "LDT: Latency-Deflated Throughput" (under r
 
 LDT combines throughput, loss and round-trip time into a single value in Mb/s. Its inputs come from `ping` and `iperf3`. The full definition and discussion are in the paper.
 
-## Contents
-
-```
-hand_examples.py             worked examples
-ldt_experiments.py           simulation experiments, part 1
-ldt_revision_experiments.py  simulation experiments, part 2
-field_measurements.py        processing of the field measurements
-field_probe.js               browser script used to collect field data
-data/                        sample and measured data
-fig/topology.tex             topology figure (TikZ)
-```
-
 ## Usage
 
-```bash
-pip install -r requirements.txt
-python3 hand_examples.py
-python3 ldt_experiments.py
-python3 ldt_revision_experiments.py
-python3 field_measurements.py
+```python
+from ldt import ldt, ldt_from_samples
+
+ldt(T=80, p=0.001, d_min=20, d_avg=24, sigma=2)   # 57.09 Mb/s
 ```
 
-The scripts write their figures to `fig/` and their results to JSON files.
+Running `python3 ldt.py` prints this example and the examples computed from `data/`. Only the Python standard library is needed.
 
 ## Citation
 
