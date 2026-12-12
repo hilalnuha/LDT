@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "LDT: Latency-Deflated Throughput (code and data)"
+repository-code: "https://github.com/hilalnuha/LDT"
+authors:
+  - family-names: Nuha
+    given-names: Hilal Hudan
+    affiliation: "School of Computing, Telkom University"
+    orcid: "https://orcid.org/0000-0002-3018-6788"
+    email: hilalnuha@ieee.org
+  - family-names: Istiqfarri
+    given-names: Ayu Qatrunnada
+    affiliation: "School of Computing, Telkom University"
+  - family-names: Hanifan
+    given-names: Abdullah
+    affiliation: "School of Computing, Telkom University"
+    orcid: "https://orcid.org/0009-0007-1133-0493"
+  - family-names: Pahlevi
+    given-names: Rizka Reza
+    affiliation: "School of Computing, Telkom University"
+preferred-citation:
+  type: article
+  title: "LDT: Latency-Deflated Throughput"
+  journal: "Computers, Materials & Continua"
+  publisher:
+    name: "Tech Science Press"
+  year: 2026
+  notes: "Under review"
+  authors:
+    - family-names: Nuha
+      given-names: Hilal Hudan
+    - family-names: Istiqfarri
+      given-names: Ayu Qatrunnada
+    - family-names: Hanifan
+      given-names: Abdullah
+    - family-names: Pahlevi
+      given-names: Rizka Reza
