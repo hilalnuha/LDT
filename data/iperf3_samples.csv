@@ -1,0 +1,4 @@
+network,description,duration_s,sent_MB,datagrams_sent,datagrams_lost
+X,Access link with AQM,30,300,200000,200
+Y,Access link with oversized drop-tail buffer,30,360,240000,480
+Z,Lossy wireless link,30,225,150000,7500
